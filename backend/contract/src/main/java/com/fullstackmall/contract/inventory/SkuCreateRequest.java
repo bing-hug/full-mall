@@ -33,7 +33,7 @@ public class SkuCreateRequest {
     @NotNull(message = "销售价不能为空")
     @DecimalMin(value = "0.01", message = "销售价必须大于0")
     @Digits(integer = 10, fraction = 2)
-    private BigDecimal price;
+    private BigDecimal salePrice;
 
     @NotNull(message = "初始库存不能为空")
     @Min(value = 0, message = "初始化库存不能小于0")
